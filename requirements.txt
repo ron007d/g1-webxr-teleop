@@ -1,0 +1,6 @@
+pyroki @ git+https://github.com/chungmin99/pyroki.git
+mujoco
+aiortc
+aiohttp-cors
+vuer[all]==0.0.41
+params-proto<3
